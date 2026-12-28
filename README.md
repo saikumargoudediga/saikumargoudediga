@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Ediga Sai Kumar Goud 👋
 
-<!--
-**saikumargoudediga/saikumargoudediga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd Year B.Tech (CSM) Student
 
-Here are some ideas to get you started:
+I'm a computer science student who builds projects with code and keeps learning along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Career Goal
+
+To start my career as a software developer through an internship where I can apply my Python and web skills, work on real-world problems and keep growing.
+
+🛠️ Skills
+Area	Skills
+Languages	Python, JavaScript, HTML, CSS
+Tools	Git, GitHub, VS Code
+Core Concepts	Operating Systems, Computer Networks
+📌 Featured Projects
+Complaint Management System
+
+A system that lets users submit, track and manage complaints until they are resolved.
+
+MediGuide AI
+
+An autonomous service agent for public hospitals.
+
+📫 Connect With Me
+
+LinkedIn     GitHub
+
+✨ Thanks for visiting my profile! ✨
